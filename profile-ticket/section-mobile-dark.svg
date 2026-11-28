@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="40" viewBox="0 0 420 40" role="img" aria-label="精选项目 / Selected Routes">
+  <rect x="1" y="1" width="418" height="38" rx="5" fill="#181B21" stroke="#363B46" stroke-width="1.4"/>
+  <rect x="2" y="34" width="416" height="4" rx="1" fill="#F59E0B"/>
+
+  <circle cx="24" cy="18.5" r="11.5" fill="#F59E0B"/>
+  <text x="24" y="22" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="9.5" font-weight="800" fill="#111317">L1</text>
+
+  <path d="M 44 18.5 H 58 M 53 13.5 L 59 18.5 L 53 23.5" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="68" y="22.5" font-family="'Segoe UI','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif" font-size="14" font-weight="800" letter-spacing="0" fill="#F4F1EA">精选项目 / SELECTED ROUTES</text>
+
+  <text x="830" y="22" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="9.5" font-weight="700" letter-spacing="0" fill="#AAA69E"/>
+</svg>
