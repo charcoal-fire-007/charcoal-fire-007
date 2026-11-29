@@ -9,5 +9,3 @@
 
 <p><a href="https://github.com/charcoal-fire-007/HandTrip"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-ticket/ember-air/card-handtrip-dark.svg"><img src="./profile-ticket/ember-air/card-handtrip-light.svg" alt="HandTrip" width="417"></picture></a>
 <a href="https://github.com/charcoal-fire-007?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-ticket/ember-air/card-archive-dark.svg"><img src="./profile-ticket/ember-air/card-archive-light.svg" alt="全部仓库 / Repositories" width="417"></picture></a></p>
-
-<p><sub>炭火 · 好好学习，天天向上。</sub></p>
